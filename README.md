@@ -1,14 +1,23 @@
 # Generador Seguro de Contraseñas
 
-**Descripción:** Proyecto académico desarrollado en Python para generar contraseñas seguras y personalizadas.
+## 1. Nombre del proyecto
+**Generador Seguro de Contraseñas**
 
-## Contenido del repositorio
+## 2. Integrante
+Jaasiel Adair Diaz Espinosa
 
-- `diagramas/`: contiene los diagramas de casos de uso, flujo y arquitectura.
-- `Gestor de contraseñas.py`: contiene el avance inicial del código del proyecto.
+## 3. Objetivo del proyecto
+Desarrollar un programa en Python que permita generar contraseñas aleatorias y seguras mediante opciones configuradas por el usuario, aplicando conocimientos básicos de programación.
 
-## Herramientas utilizadas
+## 4. Funcionalidades
+- Permite configurar las opciones para generar una contraseña.
+- Genera contraseñas de forma aleatoria.
+- Muestra la contraseña generada en pantalla.
 
-- Python
-- Visual Studio Code
-- GitHub
+## 5. Herramientas utilizadas
+- **Lenguaje de programación:** Python.
+- **Entorno de desarrollo:** Visual Studio Code.
+- **Control de versiones y almacenamiento:** GitHub.
+
+## 6. Fecha
+20 de diciembre de 2026.
